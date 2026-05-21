@@ -1,0 +1,22 @@
+*.fasl
+*.lisp-temp
+*.dx32fsl
+*.dx64fsl
+*.lx32fsl
+*.lx64fsl
+*.fas
+*.lib
+*.sbcl
+*.log
+
+# ocicl-managed dependencies (resolved by `ocicl install`)
+ocicl/
+
+# editor and OS noise
+.DS_Store
+*.swp
+*~
+.\#*
+\#*\#
+.idea/
+.vscode/
