@@ -12,6 +12,9 @@
 # ocicl-managed dependencies (resolved by `ocicl install`)
 ocicl/
 
+# bundle build output (recreated by `(weather-app:build-bundle)`)
+build/
+
 # editor and OS noise
 .DS_Store
 *.swp
